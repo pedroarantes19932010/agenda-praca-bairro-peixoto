@@ -14,7 +14,8 @@ Este é um projeto acadêmico de extensão e um protótipo inicial. A página n�
 
 - Atividades comunitárias organizadas por categoria, com imagens ilustrativas.
 - Agenda demonstrativa com horários entre 09h e 17h.
-- Formulário de proposta de atividade, preparado para abrir um e-mail ao administrador.
+- Busca de atividades sem exigir acentos, combinada com os filtros por categoria.
+- Formulário de proposta com verificação dos horários e prévia local, sem envio no modo demonstração.
 - Prévia visual de uma área de comentários para usuários cadastrados.
 - Layout responsivo para celular e computador.
 
@@ -32,13 +33,19 @@ Este é um projeto acadêmico de extensão e um protótipo inicial. A página n�
 
 A página é estática; não é necessário instalar pacotes nem iniciar um servidor.
 
+### Verificação manual
+
+1. Busque `criancas` sem cedilha: as atividades que mencionam crianças devem aparecer. Selecione **Esporte** para refinar os resultados.
+2. Busque algo inexistente e confira o aviso de nenhum resultado. Limpe a busca para voltar a ver as atividades da categoria selecionada.
+3. Preencha o formulário apenas com dados fictícios. Use início e fim iguais e confira o erro; depois corrija o horário. Em modo demonstração, a proposta aparece na página, sem iniciar nenhum envio.
+
 ## Escopo e limitações atuais
 
 - A lista de atividades foi montada a partir de informações iniciais sobre a praça e precisa ser validada com as pessoas responsáveis.
 - Os horários de futsal e pintura são propostas de organização, não horários oficialmente confirmados.
 - A referência a Juliana Alencar como responsável pela pintura também precisa de confirmação antes de divulgação oficial.
-- O formulário usa `mailto:`: abre o aplicativo de e-mail da pessoa, não envia automaticamente e não armazena respostas.
-- O código publicado usa `admin@example.com` como endereço de demonstração. Substitua-o pelo contato administrativo autorizado antes de usar a versão local.
+- Por padrão, `administratorEmail` está vazio em `index.html`: é possível revisar uma prévia com dados fictícios, sem abrir o e-mail e sem salvar respostas.
+- Se houver um endereço administrativo autorizado, preencha `administratorEmail`. Com isso, o formulário usa `mailto:` para abrir um rascunho no aplicativo de e-mail da pessoa, que ainda precisa revisar e enviar.
 - Cadastro, autenticação e publicação de comentários ainda não estão integrados. A área de comentários é apenas uma prévia visual.
 
 Essas limitações são mantidas explícitas para não apresentar informações propostas como se fossem confirmações da comunidade.
